@@ -10,13 +10,11 @@ Flintcell is the working name for a European alternative to Cloudflare Workers t
 
 Most of my own stack already runs on it.
 
-I started with a fork of [Deno's celld](https://github.com/denoland/celld), reworked the engine and rewrote the platform control plane and host layer in Rust.
+I started with a fork of [Deno's celld](https://github.com/denoland/celld), took it apart to rework how it runs and isolates multiple applications, and rewrote the entire control plane and host layer from scratch in Rust. What runs today is a very different piece of infrastructure from where it started.
 
-It runs Workers, Durable Objects with their own SQLite databases, D1, KV, R2, Queues and Workflows. I've added dynamic functions and the ability to run several applications in one process or give an application a process of its own.
+It runs Workers, Durable Objects with embedded SQLite, D1, KV, R2, Queues, Workflows and dynamic functions. Idle cells hibernate to zero memory, active cells take well under a megabyte, and dozens of real apps run comfortably on one inexpensive European server. Every acknowledged write replicates to object storage, so even if a node dies and loses its local disk, state comes back cleanly with nothing lost.
 
-I spend a fair amount of time deliberately breaking it. In one endurance test, I killed both nodes, wiped their local working directories and restored the system. All 405,452 acknowledged writes were accounted for.
-
-[Read the architecture, Rust rewrite and efficiency benchmarks.](https://github.com/J0UH/self-hosted-cloud)
+[How it works and how cheaply it runs.](https://github.com/J0UH/self-hosted-cloud)
 
 ## Vårdstationen
 
