@@ -16,6 +16,8 @@ It runs Workers, Durable Objects with their own SQLite databases, D1, KV, R2, Qu
 
 I spend a fair amount of time deliberately breaking it. In one endurance test, I killed both nodes, wiped their local working directories and restored the system. All 405,452 acknowledged writes were accounted for.
 
+[Read the architecture, Rust rewrite and efficiency benchmarks.](https://github.com/J0UH/self-hosted-cloud)
+
 ## Vårdstationen
 
 I'm working with doctors and clinic owners in Sweden on [Vårdstationen](https://vardstation.se), a connected station for self-service primary care.
