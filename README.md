@@ -13,7 +13,7 @@ Co-founder of [Aryze](https://aryze.io), building money software for banks and p
 
 ## Jomena Group
 
-Co-founder of [Jomena Group](https://jomena.group), a Nordic engineering and advisory group with two divisions:
+Founder of [Jomena Group](https://jomena.group), a Nordic engineering and advisory group with two divisions:
 
 - **Jomena Systems** — the division I lead: building and running software, financial systems, and applied AI, plus fractional CTO work, architecture reviews, technical due diligence, and compliance readiness.
 - **[Jomena Nuclear](https://jomena.group/nuclear/)** — nuclear decommissioning planning, radioactive waste management, clearance and free release, radiation protection, and regulatory reporting.
