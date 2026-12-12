@@ -96,7 +96,6 @@ I also build tools for research, self-hosted web crawling, long-running tasks th
 
 - [goodix-5201-linux](https://github.com/J0UH/goodix-5201-linux). My laptop had a fingerprint reader that Linux thought was a USB modem. I reverse-engineered its protocol and wrote a libfprint driver for it.
 - [foresight-gap](https://github.com/J0UH/foresight-gap). How much money would a battery earn if you scheduled it using tomorrow's electricity price forecast? Compare that with what it could have earned with perfect foresight. [Try it in your browser.](https://j0uh.github.io/foresight-gap/)
-- A MiCA white paper generator that turns structured data into Inline XBRL documents without running Excel macros.
 
 [About the work I can share publicly](https://github.com/J0UH/J0UH/blob/main/ABOUT.md)
 
