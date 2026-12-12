@@ -1,49 +1,66 @@
 # I'm Jodi. I love a hard problem.
 
-I build financial infrastructure, agent harnesses, and software for complicated operational work. I like being close to the interface, the machinery underneath it, and the people who have to use and run it.
+I'm the co-founder of [Aryze](https://aryze.io) and the founder of [Jomena Group](https://jomena.group).
+
+I build financial software, run most of my own infrastructure and design hardware. Lately I've been spending a lot of time on two projects: a European cloud platform you can run yourself and a new way to visit a doctor in Sweden.
+
+## Flintcell
+
+Flintcell is the working name for a European alternative to Cloudflare Workers that I'm building around a simple idea. You should be able to own the machines, run the applications and keep control of the data.
+
+Most of my own stack already runs on it.
+
+I started with a fork of [Deno's celld](https://github.com/denoland/celld), reworked the engine and rewrote the platform control plane and host layer in Rust.
+
+It runs Workers, Durable Objects with their own SQLite databases, D1, KV, R2, Queues and Workflows. I've added dynamic functions and the ability to run several applications in one process or give an application a process of its own.
+
+I spend a fair amount of time deliberately breaking it. In one endurance test, I killed both nodes, wiped their local working directories and restored the system. All 405,452 acknowledged writes were accounted for.
+
+## Vårdstationen
+
+I'm working with doctors and clinic owners in Sweden on [Vårdstationen](https://vardstation.se), a connected station for self-service primary care.
+
+The idea is to use the time you're waiting for a doctor to prepare for the consultation. An AI guide would help you describe what's wrong and take the measurements the clinical team has selected. By the time the doctor joins the video call, your readings, images and recordings would already be in the visit record.
+
+The doctor makes every medical decision.
+
+I'm building the station software and the doctor's interface, and designing our own handheld instrument and dock. The design brings together temperature, pulse and oxygen saturation, ECG, heart and lung sounds, and cameras for the throat, skin and ears.
+
+The enclosure and circuit boards are designed in code. I can change the shape of the handheld and run a check to see whether the electronics still fit inside it.
+
+We're also drafting the EU MDR technical documentation and an ISO 13485 quality management system. The station is in development and has no medical device approval or CE marking.
 
 ## Aryze
 
-Co-founder of [Aryze](https://aryze.io), building money software for banks and payment companies across several pillars:
+At [Aryze](https://aryze.io), we build money software for banks and payment companies.
 
-- **[MoneyOS](https://github.com/J0UH/moneyos-platform)** ([how it works](https://aryze.io/platform)) — durable workflows coordinating bank payments, programmable assets, FX conversion, custody, compliance, and settlement into one reconciled record.
-- **Digital Cash** ([issue & redeem](https://aryze.io/products/digital-cash), [FX](https://aryze.io/products/trading-fx)) — issuance and redemption of programmable digital money and tokenised assets, in-route FX conversion, and cross-network movement.
-- **Money in and out** ([Pay by Bank](https://aryze.io/products/pay-by-bank), [smart money](https://aryze.io/products/walletless-settlement)) — direct bank payments (checkout, account funding, payment links) alongside stablecoins and supported tokens in one journey.
-- **[Open Banking Sandbox](https://sandbox-bank.aryze.io)** — seven simulated European banks with PSD2 APIs, ISO 20022 messages, and instant payment rails for testing against realistic bank behaviour.
+- [MoneyOS](https://github.com/J0UH/moneyos-platform) coordinates payments, conversion, compliance checks and settlement, keeping a record of what happened at each step. [Follow a payment through the system.](https://aryze.io/platform)
+- Digital Cash covers [issuance and redemption](https://aryze.io/products/digital-cash), [FX](https://aryze.io/products/trading-fx) and moving tokens between networks.
+- Money in and out brings [Pay by Bank](https://aryze.io/products/pay-by-bank) and [smart money](https://aryze.io/products/walletless-settlement) into the same customer journey.
+- The [Open Banking Sandbox](https://sandbox-bank.aryze.io) simulates seven European banks. Developers can initiate a payment through a PSD2 API, approve it and follow the ISO 20022 messages through to the receiving bank.
 
 ## Jomena Group
 
-Founder of [Jomena Group](https://jomena.group), a Nordic engineering and advisory group with two divisions:
+I founded [Jomena Group](https://jomena.group), a Nordic engineering and advisory group with two divisions.
 
-- **Jomena Systems** — the division I lead: building and running software, financial systems, and applied AI, plus fractional CTO work, architecture reviews, technical due diligence, and compliance readiness.
-- **[Jomena Nuclear](https://jomena.group/nuclear/)** — nuclear decommissioning planning, radioactive waste management, clearance and free release, radiation protection, and regulatory reporting.
+I lead Jomena Systems. We build and run software, financial systems and AI applications. We also take on fractional CTO roles, review architectures, conduct technical due diligence and help companies prepare for compliance reviews.
 
-## Agent harnesses & tooling
+[Jomena Nuclear](https://jomena.group/nuclear/) advises on nuclear decommissioning, radioactive waste management, clearance and free release, radiation protection and regulatory reporting.
 
-Much of my recent engineering work goes into the machinery that makes coding agents dependable on real codebases:
+## Agent harnesses and tooling
 
-- **Harnesses & multi-model workflows** — contributing to [T3 Code](https://github.com/pingdotgg/t3code), maintaining [t3-pstack](https://github.com/J0UH/t3-pstack) for multi-provider workflows, and running multi-model PR review pipelines where independent models review and a judge verifies findings before posting.
-- **Self-hosted infrastructure** — portable skill stacks across coding agents, self-hosted web crawling and scouting, and self-hosted distributed runtimes (Workers and Durable Objects in Rust).
+I build harnesses and tools for coding agents and run the infrastructure behind them.
 
-## Open source & side builds
+One of them reviews pull requests using several models independently. A separate judge checks each finding against the code before it gets posted. Even if every reviewer agrees, the judge can throw the finding out.
 
-- **[foresight-gap](https://github.com/J0UH/foresight-gap)** ([live app](https://j0uh.github.io/foresight-gap/)) — client-side measuring instrument for 15-minute European day-ahead electricity price forecasts, scoring real battery dispatch revenue capture in EUR/MW.
-- **[goodix-5201-linux](https://github.com/J0UH/goodix-5201-linux)** — reverse-engineered Linux `libfprint` driver for the Goodix `27c6:5201` fingerprint reader.
+I also work on portable agent skills, workflows that survive interruptions and wait for human decisions, self-hosted web crawling and research, and a pool of CI runners on our own machines.
 
-## Earlier work & themes
+## A few other things I've built
 
-- **[Exchange and market infrastructure](https://github.com/J0UH/exchange-market-infrastructure)** — quote to settlement across venues, routes, and liquidity.
-- **[Developer platform and delivery](https://github.com/J0UH/developer-platform-delivery)** — APIs, deployment automation, and recovery paths.
-- **[Personal AI employee](https://github.com/J0UH/personal-ai-employee)** · **[Cadence](https://github.com/J0UH/cadence-work-management)** · **[Digital sales systems](https://github.com/J0UH/digital-sales-systems)**
+- [goodix-5201-linux](https://github.com/J0UH/goodix-5201-linux). My laptop had a fingerprint reader that Linux thought was a USB modem. I reverse-engineered its protocol and wrote a libfprint driver for it.
+- [foresight-gap](https://github.com/J0UH/foresight-gap). How much money would a battery earn if you scheduled it using tomorrow's electricity price forecast? Compare that with what it could have earned with perfect foresight. [Try it in your browser.](https://j0uh.github.io/foresight-gap/)
+- A MiCA white paper generator that turns structured data into Inline XBRL documents without running Excel macros.
 
-By theme: [Open finance and payments](https://github.com/J0UH/open-finance-payments) · [Stablecoin infrastructure](https://github.com/J0UH/stablecoin-infrastructure) · [Money and operations](https://github.com/J0UH/money-operations-systems) · [Agentic systems](https://github.com/J0UH/agentic-systems) · [Product engineering](https://github.com/J0UH/product-engineering)
+[About the work I can share publicly](https://github.com/J0UH/J0UH/blob/main/ABOUT.md)
 
-## How I work
-
-I start with the problem and look for a useful first version. Cut scope, reuse a foundation when it fits, keep the decisions understandable to the next person who has to run the result.
-
-[About these pages](https://github.com/J0UH/J0UH/blob/main/ABOUT.md) — said once.
-
-## Let's build something useful
-
-Working on a difficult problem? [Tell me what you are building](mailto:ju@jomena.group?subject=Something%20worth%20building).
+[Get in touch](mailto:ju@jomena.group)
